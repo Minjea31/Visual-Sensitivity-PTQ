@@ -1,0 +1,24 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-labelledby="name desc">
+<title id="name">Visual Sensitivity PTQ</title>
+<desc id="desc">A pair of image grids feeds a common decoder. The two outputs point toward Yes and No.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".32"><stop stop-color="#091729"/><stop offset="1" stop-color="#112f44"/></linearGradient>
+<pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#96f0df" opacity=".16"/></pattern>
+<pattern id="tiles" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="15" height="15" rx="2" fill="#90b9d1" opacity=".25"/></pattern>
+<g id="pair"><rect width="108" height="90" rx="6" fill="#0e2233" stroke="#537883"/><path d="M0 0h108v90H0z" fill="url(#tiles)"/></g>
+</defs>
+<rect width="1200" height="326" rx="20" fill="url(#bg)"/><path d="M615 1H1182Q1199 1 1199 18V305Q1199 325 1178 325H615Z" fill="url(#dots)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#f3f8ff">
+<text x="54" y="65" letter-spacing="4" font-size="15" fill="#62e3c1" font-weight="bold">MULTIMODAL  /  QUANTIZATION</text>
+<text x="50" y="141" font-size="63" letter-spacing="-3" font-weight="bold">Visual Sensitivity</text>
+<text x="50" y="211" font-size="65" font-weight="bold" fill="#62e3c1">PTQ</text>
+<text x="54" y="272" font-size="20" fill="#bbd1df">TinyLLaVA-1.5B   ·   POPE   /   VQAv2</text>
+<g transform="translate(684 45)">
+<use xlink:href="#pair"/><use xlink:href="#pair" y="144"/>
+<path fill="#65e4c1" d="M36 18h15v15H36zM54 18h15v15H54zM36 36h15v15H36zM54 36h15v15H54zM72 36h15v15H72zM54 54h15v15H54z"/>
+<path fill="#ffba83" d="M18 180h15v15H18zM36 180h15v15H36zM18 198h15v15H18zM36 198h15v15H36z"/>
+<g fill="none" stroke-width="2.6"><path stroke="#65e4c1" d="M110 45 C156 45 143 98 185 98 H280 C332 98 317 45 369 45"/><path stroke="#ffba83" d="M110 189 C156 189 143 136 185 136 H280 C332 136 317 189 369 189"/></g>
+<g stroke="#9abbcd" fill="#173d57"><rect x="180" y="60" width="20" height="114" rx="5"/><rect x="209" y="60" width="20" height="114" rx="5"/><rect x="238" y="60" width="20" height="114" rx="5"/><rect x="267" y="60" width="20" height="114" rx="5"/></g>
+<g font-weight="bold" font-size="23"><text x="382" y="53" fill="#65e4c1">YES</text><text x="382" y="197" fill="#ffba83">NO</text></g>
+<text x="233" y="207" text-anchor="middle" fill="#c2dbe8" font-size="14" letter-spacing="2">DECODER</text>
+</g></g></svg>
