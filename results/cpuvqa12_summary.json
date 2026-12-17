@@ -1,0 +1,86 @@
+[
+  {
+    "tag": "fp16",
+    "items": 24,
+    "pairs": 12,
+    "accuracy": 0.7083333333333334,
+    "pair_acc": 0.4166666666666667,
+    "flips": 0,
+    "lost": 0,
+    "gained": 0,
+    "pair_lost": 0,
+    "pair_gained": 0,
+    "order": 0.9166666666666666,
+    "yes_rate": 0.7916666666666666,
+    "mean_gap": 3.6606998443603516,
+    "attention": 0.13005204498767853,
+    "acc_ci": [
+      0.0,
+      0.0
+    ],
+    "pair_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "tag": "rtn4",
+    "items": 24,
+    "pairs": 12,
+    "accuracy": 0.6666666666666666,
+    "pair_acc": 0.3333333333333333,
+    "flips": 1,
+    "lost": 1,
+    "gained": 0,
+    "pair_lost": 1,
+    "pair_gained": 0,
+    "order": 0.9166666666666666,
+    "yes_rate": 0.8333333333333334,
+    "mean_gap": 3.2860825061798096,
+    "attention": 0.125732883810997,
+    "acc_ci": [
+      -12.5,
+      0.0
+    ],
+    "pair_ci": [
+      -25.0,
+      0.0
+    ],
+    "auc": null,
+    "ratio": 0.9815592169761658,
+    "cos": 0.9305512309074402,
+    "error": 0.14087462425231934,
+    "attention_absdiff": 0.011562730185687542,
+    "peak_increment_layer": 0
+  },
+  {
+    "tag": "rtn3",
+    "items": 24,
+    "pairs": 12,
+    "accuracy": 0.625,
+    "pair_acc": 0.25,
+    "flips": 2,
+    "lost": 2,
+    "gained": 0,
+    "pair_lost": 2,
+    "pair_gained": 0,
+    "order": 0.8333333333333334,
+    "yes_rate": 0.875,
+    "mean_gap": 1.8938297033309937,
+    "attention": 0.11934501677751541,
+    "acc_ci": [
+      -20.833333333333336,
+      0.0
+    ],
+    "pair_ci": [
+      -41.66666666666667,
+      0.0
+    ],
+    "auc": null,
+    "ratio": 0.8669949173927307,
+    "cos": 0.6233506202697754,
+    "error": 0.6416271328926086,
+    "attention_absdiff": 0.021662093698978424,
+    "peak_increment_layer": 0
+  }
+]
