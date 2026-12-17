@@ -1,0 +1,128 @@
+[
+  {
+    "tag": "fp16",
+    "items": 1000,
+    "pairs": 500,
+    "accuracy": 0.731,
+    "pair_acc": 0.47,
+    "flips": 0,
+    "lost": 0,
+    "gained": 0,
+    "pair_lost": 0,
+    "pair_gained": 0,
+    "order": 0.914,
+    "yes_rate": 0.741,
+    "mean_gap": 3.7332656383514404,
+    "attention": 0.1338704228401184,
+    "acc_ci": [
+      0.0,
+      0.0
+    ],
+    "pair_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "tag": "rtn8",
+    "items": 1000,
+    "pairs": 500,
+    "accuracy": 0.727,
+    "pair_acc": 0.462,
+    "flips": 6,
+    "lost": 5,
+    "gained": 1,
+    "pair_lost": 5,
+    "pair_gained": 1,
+    "order": 0.914,
+    "yes_rate": 0.745,
+    "mean_gap": 3.7371249198913574,
+    "attention": 0.1343696117401123,
+    "acc_ci": [
+      -0.8999999999999999,
+      0.0
+    ],
+    "pair_ci": [
+      -1.7999999999999998,
+      0.0
+    ],
+    "auc": null,
+    "ratio": 1.0032179355621338,
+    "cos": 0.9997216463088989,
+    "error": 0.0005996308173052967,
+    "attention_absdiff": 0.0005746340029872954,
+    "peak_increment_layer": 0
+  },
+  {
+    "tag": "rtn4",
+    "items": 1000,
+    "pairs": 500,
+    "accuracy": 0.755,
+    "pair_acc": 0.524,
+    "flips": 78,
+    "lost": 27,
+    "gained": 51,
+    "pair_lost": 18,
+    "pair_gained": 45,
+    "order": 0.924,
+    "yes_rate": 0.699,
+    "mean_gap": 3.42354679107666,
+    "attention": 0.12918715178966522,
+    "acc_ci": [
+      0.8,
+      4.0
+    ],
+    "pair_ci": [
+      2.4,
+      8.4
+    ],
+    "auc": {
+      "changes": 74,
+      "mse": 0.47782641796726305,
+      "diff": 0.4825846973734297,
+      "base": 0.8572198959522903,
+      "extended": 0.856109630757518
+    },
+    "ratio": 0.9677168130874634,
+    "cos": 0.9313985109329224,
+    "error": 0.14140060544013977,
+    "attention_absdiff": 0.012252743355929852,
+    "peak_increment_layer": 0
+  },
+  {
+    "tag": "rtn3",
+    "items": 1000,
+    "pairs": 500,
+    "accuracy": 0.622,
+    "pair_acc": 0.248,
+    "flips": 147,
+    "lost": 128,
+    "gained": 19,
+    "pair_lost": 119,
+    "pair_gained": 8,
+    "order": 0.894,
+    "yes_rate": 0.866,
+    "mean_gap": 2.082531213760376,
+    "attention": 0.12187233567237854,
+    "acc_ci": [
+      -12.9,
+      -8.799999999999999
+    ],
+    "pair_ci": [
+      -26.200000000000003,
+      -18.2
+    ],
+    "auc": {
+      "changes": 139,
+      "mse": 0.5126447318599414,
+      "diff": 0.494350226190239,
+      "base": 0.6976025827537415,
+      "extended": 0.7050758285338489
+    },
+    "ratio": 0.8786087036132812,
+    "cos": 0.6733473539352417,
+    "error": 0.5972080230712891,
+    "attention_absdiff": 0.0226746816188097,
+    "peak_increment_layer": 0
+  }
+]

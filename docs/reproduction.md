@@ -57,3 +57,5 @@ bash summarize.sh
 | [COCO](https://cocodataset.org/#termsofuse) | val2014 이미지. 사용 조건은 원작자별로 다르다. |
 
 모델과 원본 사진은 저장소에 포함하지 않았다. VQAv2 질문과 주석은 [VQA 데이터 이용 조건](https://visualqa.org/download.html)을 따른다. 결과 파일에는 선택한 질의와 정답, 식별자, 모델 점수 및 요약 통계가 포함된다. 외부 구현과 가중치는 각 배포처의 라이선스를 따른다. 구성은 [GPTQ](https://github.com/IST-DASLab/gptq)의 모델별 실행 진입점과 [AWQ](https://github.com/mit-han-lab/llm-awq)의 실행 스크립트 및 그림 배치를 참고했다.
+
+후속 356장 평가는 GPU 실험 후 `bash extension.sh`로 실행한다. 이어서 `bash finalize.sh`로 보고서와 그래프를 갱신한다.
